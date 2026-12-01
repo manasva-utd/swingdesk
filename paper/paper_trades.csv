@@ -106,3 +106,5 @@ id,strategy,symbol,side,regime,status,signal_date,entry_date,plan_entry,entry,st
 105,INTRADAY_ORB,UNIONBANK,LONG,GREEN,CLOSED,2026-11-30,2026-11-30,,216.85,215.4,219.75,208,2026-11-30 10:45,215.4,stop,-301.6,63.01,-364.61,-1.21,-1.0,2.4,Above first-hour range 211.78-216.83 and VWAP 215.67; +2.73% vs Nifty +0.90%; volume 1.3x normal
 106,DIP_BUY,ADANIGREEN,LONG,GREEN,PENDING,2026-11-27,,1282.5,1282.5,1147.2,1327.6,11,,,,,,,,,3.5,"dip -4.6% in 3d, RSI2 3.5"
 107,DIP_BUY,TMCV,LONG,GREEN,PENDING,2026-11-27,,408.95,408.95,360.95,424.95,36,,,,,,,,,5.7,"dip -6.4% in 3d, RSI2 5.7"
+108,INTRADAY_ORB,HAL,LONG,GREEN,OPEN,2026-12-01,2026-12-01,,5404.0,5377.6,5456.8,11,,,,,,,,,7.92,Above first-hour range 5247.00-5361.00 and VWAP 5340.66; +2.46% vs Nifty -0.18%; volume 3.8x normal
+109,INTRADAY_ORB,NTPC,SHORT,GREEN,OPEN,2026-12-01,2026-12-01,,325.8,327.45,322.45,180,,,,,,,,,4.32,Below first-hour range 326.55-332.90 and VWAP 328.12; -2.85% vs Nifty -0.18%; volume 1.6x normal
