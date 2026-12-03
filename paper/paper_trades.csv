@@ -113,3 +113,4 @@ id,strategy,symbol,side,regime,status,signal_date,entry_date,plan_entry,entry,st
 112,DIP_BUY,ADANIPOWER,LONG,GREEN,PENDING,2026-12-02,,192.35,192.35,175.15,198.1,77,,,,,,,,,4.0,"dip -3.5% in 3d, RSI2 4.0"
 113,DIP_BUY,INDIGO,LONG,GREEN,PENDING,2026-12-02,,5315.95,5315.95,4879.35,5461.5,2,,,,,,,,,5.6,"dip -3.5% in 3d, RSI2 5.6"
 114,DIP_BUY,HEROMOTOCO,LONG,GREEN,PENDING,2026-12-02,,5193.45,5193.45,4722.3,5350.5,2,,,,,,,,,6.7,"dip -6.2% in 3d, RSI2 6.7"
+115,INTRADAY_ORB,TECHM,SHORT,GREEN,OPEN,2026-12-03,2026-12-03,,889.85,895.7,878.15,51,,,,,,,,,3.81,Below first-hour range 890.50-913.80 and VWAP 899.75; -1.84% vs Nifty -0.24%; volume 2.4x normal
