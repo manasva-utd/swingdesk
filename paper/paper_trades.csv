@@ -115,3 +115,5 @@ id,strategy,symbol,side,regime,status,signal_date,entry_date,plan_entry,entry,st
 114,DIP_BUY,HEROMOTOCO,LONG,GREEN,EXPIRED,2026-12-02,,5193.45,5193.45,4722.3,5350.5,2,,,limit not reached next session,,,,,,6.7,"dip -6.2% in 3d, RSI2 6.7"
 115,INTRADAY_ORB,TECHM,SHORT,GREEN,CLOSED,2026-12-03,2026-12-03,,889.85,895.7,878.15,51,2026-12-03 13:00,895.7,stop,-298.35,63.21,-361.56,-1.21,-1.0,3.81,Below first-hour range 890.50-913.80 and VWAP 899.75; -1.84% vs Nifty -0.24%; volume 2.4x normal
 116,DIP_BUY,CANBK,LONG,GREEN,PENDING,2026-12-03,,124.85,124.85,114.25,128.4,120,,,,,,,,,9.3,"dip -4.2% in 3d, RSI2 9.3"
+117,INTRADAY_ORB,AXISBANK,LONG,GREEN,OPEN,2026-12-04,2026-12-04,,1445.3,1436.85,1462.2,35,,,,,,,,,6.88,Above first-hour range 1400.10-1443.40 and VWAP 1430.35; +2.66% vs Nifty +0.26%; volume 2.9x normal
+118,INTRADAY_ORB,KOTAKBANK,LONG,GREEN,OPEN,2026-12-04,2026-12-04,,528.2,525.35,533.9,105,,,,,,,,,3.82,Above first-hour range 514.00-526.90 and VWAP 524.34; +2.10% vs Nifty +0.26%; volume 2.1x normal
