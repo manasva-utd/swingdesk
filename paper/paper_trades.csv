@@ -117,3 +117,4 @@ id,strategy,symbol,side,regime,status,signal_date,entry_date,plan_entry,entry,st
 116,DIP_BUY,CANBK,LONG,GREEN,PENDING,2026-12-03,,124.85,124.85,114.25,128.4,120,,,,,,,,,9.3,"dip -4.2% in 3d, RSI2 9.3"
 117,INTRADAY_ORB,AXISBANK,LONG,GREEN,CLOSED,2026-12-04,2026-12-04,,1445.3,1436.85,1462.2,35,2026-12-04 11:00,1462.2,target,591.5,65.2,526.3,1.78,2.0,6.88,Above first-hour range 1400.10-1443.40 and VWAP 1430.35; +2.66% vs Nifty +0.26%; volume 2.9x normal
 118,INTRADAY_ORB,KOTAKBANK,LONG,GREEN,CLOSED,2026-12-04,2026-12-04,,528.2,525.35,533.9,105,2026-12-04 11:15,533.9,target,598.5,66.92,531.58,1.78,2.0,3.82,Above first-hour range 514.00-526.90 and VWAP 524.34; +2.10% vs Nifty +0.26%; volume 2.1x normal
+119,INTRADAY_ORB,DRREDDY,LONG,GREEN,OPEN,2026-12-07,2026-12-07,,1434.4,1427.65,1447.9,44,,,,,,,,,10.47,Above first-hour range 1394.40-1426.00 and VWAP 1421.88; +3.67% vs Nifty +0.18%; volume 4.1x normal
