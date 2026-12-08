@@ -120,3 +120,5 @@ id,strategy,symbol,side,regime,status,signal_date,entry_date,plan_entry,entry,st
 119,INTRADAY_ORB,DRREDDY,LONG,GREEN,CLOSED,2026-12-07,2026-12-07,,1434.4,1427.65,1447.9,44,2026-12-07 10:30,1427.65,stop,-297.0,69.36,-366.36,-1.23,-1.0,10.47,Above first-hour range 1394.40-1426.00 and VWAP 1421.88; +3.67% vs Nifty +0.18%; volume 4.1x normal
 120,DIP_BUY,CHOLAFIN,LONG,GREEN,PENDING,2026-12-04,,1684.0,1684.0,1537.9,1732.7,8,,,,,,,,,0.8,"dip -3.8% in 3d, RSI2 0.8"
 121,DIP_BUY,INDUSINDBK,LONG,GREEN,PENDING,2026-12-04,,890.75,890.75,804.9,919.35,16,,,,,,,,,8.0,"dip -4.3% in 3d, RSI2 8.0"
+122,INTRADAY_ORB,ASIANPAINT,LONG,GREEN,OPEN,2026-12-08,2026-12-08,,2630.0,2617.55,2654.9,24,,,,,,,,,3.65,Above first-hour range 2576.00-2623.00 and VWAP 2611.48; +3.14% vs Nifty +0.98%; volume 1.7x normal
+123,INTRADAY_ORB,AMBUJACEM,LONG,GREEN,OPEN,2026-12-08,2026-12-08,,374.5,372.35,378.75,140,,,,,,,,,2.44,Above first-hour range 366.15-374.35 and VWAP 372.31; +2.24% vs Nifty +0.98%; volume 1.9x normal
