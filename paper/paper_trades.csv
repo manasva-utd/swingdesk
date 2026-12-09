@@ -124,3 +124,4 @@ id,strategy,symbol,side,regime,status,signal_date,entry_date,plan_entry,entry,st
 123,INTRADAY_ORB,AMBUJACEM,LONG,GREEN,CLOSED,2026-12-08,2026-12-08,,374.5,372.35,378.75,140,2026-12-08 11:00,372.35,stop,-301.0,65.59,-366.59,-1.22,-1.0,2.44,Above first-hour range 366.15-374.35 and VWAP 372.31; +2.24% vs Nifty +0.98%; volume 1.9x normal
 124,DIP_BUY,CHOLAFIN,LONG,GREEN,PENDING,2026-12-07,,1667.7,1667.7,1520.35,1716.8,8,,,,,,,,,0.5,"dip -3.4% in 3d, RSI2 0.5"
 125,DIP_BUY,LODHA,LONG,GREEN,PENDING,2026-12-07,,1149.45,1149.45,997.15,1200.2,13,,,,,,,,,3.4,"dip -3.9% in 3d, RSI2 3.4"
+126,INTRADAY_ORB,VBL,SHORT,GREEN,OPEN,2026-12-09,2026-12-09,,433.5,435.95,428.6,122,,,,,,,,,3.42,Below first-hour range 434.00-444.35 and VWAP 436.32; -1.93% vs Nifty -0.02%; volume 1.8x normal
