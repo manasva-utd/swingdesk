@@ -151,3 +151,5 @@ id,strategy,symbol,side,regime,status,signal_date,entry_date,plan_entry,entry,st
 150,DIP_BUY,SBIN,LONG,GREEN,PENDING,2026-12-16,,1076.35,1076.35,1006.85,1099.5,13,,,,,,,,,5.8,"dip -3.6% in 3d, RSI2 5.8"
 151,DIP_BUY,BANKINDIA,LONG,GREEN,PENDING,2026-12-16,,161.35,161.35,143.5,167.3,92,,,,,,,,,7.0,"dip -6.2% in 3d, RSI2 7.0"
 152,DIP_BUY,PNB,LONG,GREEN,PENDING,2026-12-16,,139.25,139.25,126.4,143.55,107,,,,,,,,,7.5,"dip -4.9% in 3d, RSI2 7.5"
+153,INTRADAY_ORB,TRENT,LONG,GREEN,OPEN,2026-12-17,2026-12-17,,3213.7,3194.0,3253.05,15,,,,,,,,,3.65,Above first-hour range 3152.90-3191.50 and VWAP 3188.06; +1.89% vs Nifty -0.35%; volume 1.6x normal
+154,INTRADAY_ORB,MAXHEALTH,LONG,GREEN,OPEN,2026-12-17,2026-12-17,,1128.3,1121.4,1142.15,43,,,,,,,,,2.96,Above first-hour range 1109.50-1123.70 and VWAP 1118.64; +1.89% vs Nifty -0.35%; volume 1.3x normal
