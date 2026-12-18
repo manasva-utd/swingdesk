@@ -158,3 +158,4 @@ id,strategy,symbol,side,regime,status,signal_date,entry_date,plan_entry,entry,st
 157,DIP_BUY,HCLTECH,LONG,GREEN,PENDING,2026-12-17,,1386.3,1386.3,1244.65,1433.5,10,,,,,,,,,5.0,"dip -5.8% in 3d, RSI2 5.0"
 158,DIP_BUY,BSE,LONG,GREEN,PENDING,2026-12-17,,3836.5,3836.5,3487.0,3953.0,3,,,,,,,,,6.9,"dip -4.0% in 3d, RSI2 6.9"
 159,DIP_BUY,PRESTIGE,LONG,GREEN,PENDING,2026-12-17,,1638.7,1638.7,1458.1,1698.9,9,,,,,,,,,8.3,"dip -5.3% in 3d, RSI2 8.3"
+160,INTRADAY_ORB,SUNPHARMA,LONG,GREEN,OPEN,2026-12-18,2026-12-18,,2123.8,2113.65,2144.1,29,,,,,,,,,5.7,Above first-hour range 2070.20-2123.00 and VWAP 2107.99; +1.86% vs Nifty -0.04%; volume 3.4x normal
