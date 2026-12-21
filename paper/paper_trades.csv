@@ -163,3 +163,5 @@ id,strategy,symbol,side,regime,status,signal_date,entry_date,plan_entry,entry,st
 162,DIP_BUY,AXISBANK,LONG,GREEN,PENDING,2026-12-18,,1373.85,1373.85,1279.15,1405.4,10,,,,,,,,,4.1,"dip -3.9% in 3d, RSI2 4.1"
 163,DIP_BUY,INDIGO,LONG,GREEN,PENDING,2026-12-18,,5443.15,5443.15,5026.6,5582.0,2,,,,,,,,,7.1,"dip -3.6% in 3d, RSI2 7.1"
 164,DIP_BUY,PHOENIXLTD,LONG,GREEN,PENDING,2026-12-18,,2124.8,2124.8,1895.0,2201.4,7,,,,,,,,,7.9,"dip -4.5% in 3d, RSI2 7.9"
+165,INTRADAY_ORB,AMBUJACEM,SHORT,GREEN,OPEN,2026-12-21,2026-12-21,,329.35,331.15,325.75,167,,,,,,,,,4.69,Below first-hour range 330.00-339.80 and VWAP 331.90; -3.19% vs Nifty -0.88%; volume 2.0x normal
+166,INTRADAY_ORB,HDFCAMC,LONG,GREEN,OPEN,2026-12-21,2026-12-21,,2741.2,2724.7,2774.2,18,,,,,,,,,3.2,Above first-hour range 2681.20-2739.10 and VWAP 2724.72; +1.33% vs Nifty -0.88%; volume 1.5x normal
