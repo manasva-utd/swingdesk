@@ -190,3 +190,5 @@ id,strategy,symbol,side,regime,status,signal_date,entry_date,plan_entry,entry,st
 189,DIP_BUY,MAXHEALTH,LONG,GREEN,PENDING,2026-12-24,,1064.35,1064.35,971.8,1095.2,14,,,,,,,,,6.6,"dip -3.6% in 3d, RSI2 6.6"
 190,DIP_BUY,BEL,LONG,GREEN,PENDING,2026-12-24,,403.15,403.15,375.4,412.4,37,,,,,,,,,6.6,"dip -3.2% in 3d, RSI2 6.6"
 191,DIP_BUY,LODHA,LONG,GREEN,PENDING,2026-12-24,,1141.85,1141.85,1006.4,1187.0,13,,,,,,,,,8.2,"dip -5.0% in 3d, RSI2 8.2"
+192,INTRADAY_ORB,PFC,LONG,GREEN,OPEN,2026-12-28,2026-12-28,,307.85,306.45,310.7,210,,,,,,,,,1.32,Above first-hour range 302.70-306.25 and VWAP 305.64; +0.80% vs Nifty +0.13%; volume 2.0x normal
+193,INTRADAY_ORB,JIOFIN,LONG,GREEN,OPEN,2026-12-28,2026-12-28,,203.8,202.85,205.65,321,,,,,,,,,0.53,Above first-hour range 200.54-202.97 and VWAP 201.88; +0.53% vs Nifty +0.13%; volume 1.3x normal
