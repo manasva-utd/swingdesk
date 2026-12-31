@@ -196,3 +196,4 @@ id,strategy,symbol,side,regime,status,signal_date,entry_date,plan_entry,entry,st
 195,DIP_BUY,MCX,LONG,GREEN,EXPIRED,2026-12-28,,3697.8,3697.8,3307.85,3827.8,4,,,limit not reached next session,,,,,,2.7,"dip -4.3% in 3d, RSI2 2.7"
 196,DIP_BUY,HAL,LONG,GREEN,PENDING,2026-12-29,,5301.95,5301.95,4851.8,5452.0,2,,,,,,,,,3.6,"dip -4.8% in 3d, RSI2 3.6"
 197,DIP_BUY,TATACONSUM,LONG,GREEN,PENDING,2026-12-29,,1066.05,1066.05,976.75,1095.8,14,,,,,,,,,7.5,"dip -5.5% in 3d, RSI2 7.5"
+198,INTRADAY_ORB,ULTRACEMCO,SHORT,GREEN,OPEN,2026-12-31,2026-12-31,,11469.0,11520.7,11365.6,5,,,,,,,,,2.02,Below first-hour range 11502.00-11690.00 and VWAP 11541.15; -1.31% vs Nifty -0.19%; volume 1.8x normal
